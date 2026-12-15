@@ -1,0 +1,12 @@
+{
+  "name": "shaqarigram",
+  "version": "1.0.0",
+  "description": "Shaqarigram — Classic Twitter-inspired social media with Discord-style servers, DMs, calls, screenshare, live streams, and Nitro customization.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
